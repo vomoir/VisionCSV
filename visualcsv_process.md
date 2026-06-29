@@ -9,6 +9,11 @@ Viewed index.js:1-403
 Run app thusly:
 node index.js D:/MyHolidayPhotos
 
+Use the optional third parameter in the command line:
+
+Example: Search for "Ruth"
+node index.js d:\Europe_2016 ruth
+
 ### Code Analysis & Description
 
 The main codebase is contained in [index.js](file:///d:/VisionCSV/index.js). It is a Node.js utility designed to scan directories for images, perform face detection/recognition, extract metadata, reverse-geocode coordinates, and export the audited results into a CSV file.
